@@ -1,5 +1,7 @@
 # fwparse
 
+[![CI](https://github.com/davidpluharik-wq/fwparse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/fwparse/actions/workflows/ci.yml)
+
 Explain an nftables ruleset offline: trace which rule decides a flow, flag shadowed or
 unreachable rules, and summarize tables, chains and hooks. Python 3.9+, zero runtime
 dependencies, standard library only.
